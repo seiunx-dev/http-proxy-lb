@@ -14,7 +14,7 @@ COPY src ./src
 RUN cargo build --release --locked
 
 # Runtime stage
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Install runtime dependencies
 RUN apk add --no-cache \
